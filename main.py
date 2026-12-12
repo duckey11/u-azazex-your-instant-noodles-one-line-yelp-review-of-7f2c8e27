@@ -1,6 +1,6 @@
 import os
 
-LINE = "5 stars: Dimas ate me in a hospital corridor at 3:40 a.m. the night his daughter was born and framed my empty, sauce-stained packet above her crib; 1 star: he still calls me junk food."
+LINE = "★★★★★ Nadia, 12:38 a.m., cross-legged on bare boards between boxes: all four friends who promised to lift bailed, I was packed last, opened first, and eaten before she found her pillow."
 
 
 def main():
